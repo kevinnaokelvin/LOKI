@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T00:00:00Z",
+  "updated_at": "2026-12-22T23:10:00Z",
   "operations": {
     "T": true,
     "M": true,
@@ -8,6 +8,8 @@
     "A": true,
     "C": true
   },
-  "devices": {},
+  "devices": {
+    "T-55-072EBC6B0": true
+  },
   "labels": {}
 }
