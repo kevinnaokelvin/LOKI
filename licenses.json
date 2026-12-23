@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T02:25:00Z",
+  "updated_at": "2026-12-23T12:00:00Z",
   "operations": {
-    "T": true,
+    "T": false,
     "M": true,
     "B": true,
     "A": true,
