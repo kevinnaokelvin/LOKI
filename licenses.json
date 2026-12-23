@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T14:51:15.723Z",
+  "updated_at": "2026-12-23T16:43:42.243Z",
   "operations": {
-    "T": true,
+    "T": false,
     "M": true,
     "B": true,
     "A": true,
@@ -10,7 +10,7 @@
   },
   "devices": {
     "T-29-2A5C56692": true,
-    "T-63-C194FB103": true
+    "T-63-C194FB103": false
   },
   "labels": {
     "T-29-2A5C56692": "Central da tirolesa (notebook OPTIX-EPX) — maquina inicial de testes do L.O.K.I., 22-23/12/2026"
