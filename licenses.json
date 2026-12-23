@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-23T00:00:00Z",
+  "operations": {
+    "T": true,
+    "M": true,
+    "B": true,
+    "A": true,
+    "C": true
+  },
+  "devices": {},
+  "labels": {}
+}
